@@ -22,7 +22,7 @@ concurrency:
 jobs:
   snipe:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v7
         with:
@@ -58,7 +58,7 @@ jobs:
           SHAPE_CONFIGS: "2:12"
           BOOT_VOLUME_GB: "100"
           DISPLAY_NAME: "deep-craton"
-          RUN_MINUTES: ${{ vars.RUN_MINUTES }}
+          RUN_MINUTES: "330"
           RETRY_INTERVAL_SECONDS: ${{ vars.RETRY_INTERVAL_SECONDS }}
         run: python oracle_sniper.py
 
